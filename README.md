@@ -10,6 +10,7 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 - Lokale agenda met afspraken toevoegen en verwijderen
 - Nieuwsheadlines uit een instelbare RSS-feed (standaard NOS)
 - Uitgebreid weer met gevoelstemperatuur, luchtvochtigheid, wind, neerslag, UV-index, zonuren en driedaagse verwachting
+- Live Google Agenda en vijf recente Gmail-inboxberichten na OAuth-toestemming
 - Lokale herinneringen en notities
 - Instelbare weerlocatie
 - JSON-back-up maken en terugzetten
@@ -30,8 +31,9 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 
 ## Beperkingen
 - Weer gebruikt Open-Meteo en vraagt locatie-toestemming, of gebruikt een plaatsnaam die je zelf instelt.
-- De agenda-afspraken, herinneringen, notities en instellingen worden lokaal in de browser opgeslagen en synchroniseren niet automatisch tussen apparaten. Google Agenda blijft beschikbaar als snelkoppeling.
+- Eigen agenda-afspraken, herinneringen, notities en instellingen worden lokaal in de browser opgeslagen en synchroniseren niet automatisch tussen apparaten. Google Agenda-data wordt via een OAuth-koppeling live opgehaald en alleen-lezen getoond.
+- Vul in Instellingen de webapp-OAuth-client-ID van Google Cloud in. Schakel Google Calendar API en Gmail API in en registreer de exacte website-origin. De OAuth-client-ID wordt lokaal in elke browser opgeslagen; de gebruiker verleent toegang door de Agenda- of Gmail-kaart te openen. Gmail-leestoegang is een beperkte Google OAuth-scope en kan verificatie van de app vereisen.
 - De nieuwsfeed toont RSS-koppen. De standaardbron is NOS; de RSS-feed kan via Instellingen worden aangepast. RSS wordt via RSS2JSON opgehaald en opent het artikel op de website van de bron.
-- Gmail opent de Gmail-website. Live Gmail- en Google Agenda-gegevens vereisen een Google Cloud-project en OAuth-toestemming; die koppeling is nog niet ingericht.
+- Gmail toont maximaal vijf recente inboxberichten en kan Gmail openen voor het hele postvak.
 - Wis de websitegegevens niet zonder eerst een back-up te maken.
 - Oude iOS-versies kunnen moderne Google-inlogschermen of websites beperkt ondersteunen. De app zelf gebruikt bewust gewone HTML/CSS/JavaScript.

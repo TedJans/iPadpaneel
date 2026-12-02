@@ -24,6 +24,8 @@
   <p class="hint">Leeg laten: ThuisPaneel vraagt toestemming voor je locatie als je browser dat ondersteunt.</p>
   <label>Nieuwswebsite<input id="newsUrl" placeholder="https://nos.nl/"></label>
   <label>Nieuwsfeed (RSS)<input id="newsFeedUrl" placeholder="https://feeds.nos.nl/nosnieuwsalgemeen"></label>
+  <label>Google OAuth Client ID<input id="googleClientId" placeholder="1234567890-abc.apps.googleusercontent.com" autocomplete="off"></label>
+  <p class="hint">Gebruik een webapp OAuth-client-ID. Schakel in hetzelfde Cloud-project Calendar API en Gmail API in en voeg de website-origin toe als geautoriseerde JavaScript-origin. Vul hier geen client secret in.</p>
   <label>Eigen snelkoppeling<input id="shortcutUrl" placeholder="https://voorbeeld.nl"></label>
   <label>Naam snelkoppeling<input id="shortcutName" placeholder="Bijv. Mijn website"></label>
   <div class="actions"><button id="saveSettings" class="primary">Opslaan</button></div>
@@ -37,7 +39,7 @@
 <main>
   <section class="tiles">
     <article class="tile blue" data-panel="agenda"><button class="tile-head" aria-expanded="false"><span class="symbol">▦</span><b>AGENDA</b></button><small id="agendaSummary">Bekijk of voeg afspraken toe</small><div class="tile-details hidden" id="panel-agenda"></div></article>
-    <article class="tile orange" data-panel="mail"><button class="tile-head" aria-expanded="false"><span class="symbol">✉</span><b>GMAIL</b></button><small>Inbox openen · live weergave nog niet gekoppeld</small><div class="tile-details hidden" id="panel-mail"></div></article>
+    <article class="tile orange" data-panel="mail"><button class="tile-head" aria-expanded="false"><span class="symbol">✉</span><b>GMAIL</b></button><small id="mailSummary">Live inbox ophalen bij openen</small><div class="tile-details hidden" id="panel-mail"></div></article>
     <article class="tile green" data-panel="weather"><button class="tile-head" aria-expanded="false"><span class="symbol" id="weatherIcon">☀</span><b>WEER</b></button><small id="weatherSummary">Weer ophalen…</small><div class="tile-details hidden" id="panel-weather"></div></article>
     <article class="tile purple" data-panel="news"><button class="tile-head" aria-expanded="false"><span class="symbol">▤</span><b>NIEUWS</b></button><small id="newsSummary">Laatste headlines ophalen…</small><div class="tile-details hidden" id="panel-news"></div></article>
     <article class="tile pink" data-panel="notes"><button class="tile-head" aria-expanded="false"><span class="symbol">✎</span><b>NOTITIES</b></button><small id="notesSummary">Eigen notities</small><div class="tile-details hidden" id="panel-notes"></div></article>
@@ -57,4 +59,5 @@
   </section>
 </div>
 <script src="app.js"></script>
+<script async src="https://accounts.google.com/gsi/client" onload="googleIdentityReady()"></script>
 </body></html>
