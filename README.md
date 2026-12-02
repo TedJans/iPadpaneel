@@ -9,6 +9,7 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 - Instellingen blijven zichtbaar tot je ze zelf sluit; opslaan staat boven en onderaan
 - Lokale agenda met afspraken toevoegen en verwijderen
 - Nieuwsheadlines uit een instelbare RSS-feed (standaard NOS)
+- Uitgebreid weer met gevoelstemperatuur, luchtvochtigheid, wind, neerslag, UV-index, zonuren en driedaagse verwachting
 - Lokale herinneringen en notities
 - Instelbare weerlocatie
 - JSON-back-up maken en terugzetten
@@ -31,6 +32,6 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 - Weer gebruikt Open-Meteo en vraagt locatie-toestemming, of gebruikt een plaatsnaam die je zelf instelt.
 - De agenda-afspraken, herinneringen, notities en instellingen worden lokaal in de browser opgeslagen en synchroniseren niet automatisch tussen apparaten. Google Agenda blijft beschikbaar als snelkoppeling.
 - De nieuwsfeed toont RSS-koppen. De standaardbron is NOS; de RSS-feed kan via Instellingen worden aangepast. RSS wordt via RSS2JSON opgehaald en opent het artikel op de website van de bron.
-- Gmail opent de Gmail-website. Directe Gmail-integratie vereist OAuth/API-configuratie en is niet inbegrepen.
+- Gmail opent de Gmail-website. Live Gmail- en Google Agenda-gegevens vereisen een Google Cloud-project en OAuth-toestemming; die koppeling is nog niet ingericht.
 - Wis de websitegegevens niet zonder eerst een back-up te maken.
 - Oude iOS-versies kunnen moderne Google-inlogschermen of websites beperkt ondersteunen. De app zelf gebruikt bewust gewone HTML/CSS/JavaScript.
