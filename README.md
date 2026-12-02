@@ -4,7 +4,9 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 
 ## Inhoud
 - Klok en datum
-- Tegels voor Google Agenda, Gmail, weer, nieuws, notities en snelkoppelingen
+- Tegels voor agenda, Gmail, weer, nieuws, notities en snelkoppelingen
+- Lokale agenda met afspraken toevoegen en verwijderen
+- Nieuwsheadlines uit een instelbare RSS-feed (standaard NOS)
 - Lokale herinneringen en notities
 - Instelbare weerlocatie
 - JSON-back-up maken en terugzetten
@@ -25,7 +27,8 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 
 ## Beperkingen
 - Weer gebruikt Open-Meteo en vraagt locatie-toestemming, of gebruikt een plaatsnaam die je zelf instelt.
-- Agenda en Gmail openen de Google-websites. Directe Gmail-/Agenda-integratie met ingebouwde gegevens vereist OAuth/API-configuratie en is niet inbegrepen.
-- Nieuws opent de ingestelde nieuwswebsite; er is geen live nieuwsfeed in het dashboard ingebouwd.
-- Notities, herinneringen en instellingen worden lokaal in Safari opgeslagen. Wis de websitegegevens niet zonder eerst een back-up te maken.
+- De agenda-afspraken, herinneringen, notities en instellingen worden lokaal in de browser opgeslagen en synchroniseren niet automatisch tussen apparaten. Google Agenda blijft beschikbaar als snelkoppeling.
+- De nieuwsfeed toont RSS-koppen. De standaardbron is NOS; de RSS-feed kan via Instellingen worden aangepast. RSS wordt via RSS2JSON opgehaald en opent het artikel op de website van de bron.
+- Gmail opent de Gmail-website. Directe Gmail-integratie vereist OAuth/API-configuratie en is niet inbegrepen.
+- Wis de websitegegevens niet zonder eerst een back-up te maken.
 - Oude iOS-versies kunnen moderne Google-inlogschermen of websites beperkt ondersteunen. De app zelf gebruikt bewust gewone HTML/CSS/JavaScript.

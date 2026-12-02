@@ -20,10 +20,10 @@
 </header>
 <main>
   <section class="tiles">
-    <button class="tile blue" data-panel="agenda"><span class="symbol">▦</span><b>AGENDA</b><small id="agendaSummary">Open Google Agenda</small></button>
+    <button class="tile blue" data-panel="agenda"><span class="symbol">▦</span><b>AGENDA</b><small id="agendaSummary">Bekijk of voeg afspraken toe</small></button>
     <button class="tile orange" data-panel="mail"><span class="symbol">✉</span><b>GMAIL</b><small>Open je inbox</small></button>
     <button class="tile green" data-panel="weather"><span class="symbol" id="weatherIcon">☀</span><b>WEER</b><small id="weatherSummary">Weer ophalen…</small></button>
-    <button class="tile purple" data-panel="news"><span class="symbol">▤</span><b>NIEUWS</b><small>Nieuws openen</small></button>
+    <button class="tile purple" data-panel="news"><span class="symbol">▤</span><b>NIEUWS</b><small>Laatste headlines</small></button>
     <button class="tile pink" data-panel="notes"><span class="symbol">✎</span><b>NOTITIES</b><small id="notesSummary">Eigen notities</small></button>
     <button class="tile teal" data-panel="shortcuts"><span class="symbol">⌂</span><b>SNELKOPPELINGEN</b><small>Handige websites</small></button>
   </section>
@@ -33,9 +33,14 @@
       <div id="reminderList" class="reminders"><span class="muted">Nog geen herinneringen.</span></div>
     </div>
     <div class="panel status">
-      <div class="panel-title">DAGOVERZICHT</div>
-      <div id="dayInfo" class="muted">Alles overzichtelijk bij elkaar.</div>
-      <div class="quicklinks"><a href="https://calendar.google.com/" target="_blank">Agenda ↗</a><a href="https://mail.google.com/" target="_blank">Gmail ↗</a></div>
+      <div class="panel-title">AGENDA <button class="mini" id="addEvent">＋</button></div>
+      <div id="agendaPreview" class="agenda-preview muted">Nog geen afspraken ingepland.</div>
+      <div class="quicklinks"><button class="text-button" id="openAgenda">Bekijk agenda</button><a href="https://calendar.google.com/" target="_blank" rel="noopener">Google Agenda ↗</a></div>
+    </div>
+    <div class="panel news-preview">
+      <div class="panel-title">LAATSTE NIEUWS</div>
+      <div id="newsPreview" class="muted">Tik op de nieuwstegel om headlines op te halen.</div>
+      <button class="text-button" id="openNews">Open nieuwsfeed</button>
     </div>
   </section>
 </main>
@@ -50,7 +55,8 @@
     <div class="dialog-head"><h2>Instellingen</h2><button class="close" id="settingsClose">×</button></div>
     <label>Weerlocatie (plaatsnaam)<input id="city" placeholder="Bijv. Sneek"></label>
     <p class="hint">Leeg laten: ThuisPaneel vraagt toestemming voor je locatie als je browser dat ondersteunt.</p>
-    <label>Nieuwslink<input id="newsUrl" placeholder="https://nos.nl/"></label>
+    <label>Nieuwswebsite<input id="newsUrl" placeholder="https://nos.nl/"></label>
+    <label>Nieuwsfeed (RSS)<input id="newsFeedUrl" placeholder="https://feeds.nos.nl/nosnieuwsalgemeen"></label>
     <label>Eigen snelkoppeling<input id="shortcutUrl" placeholder="https://voorbeeld.nl"></label>
     <label>Naam snelkoppeling<input id="shortcutName" placeholder="Bijv. Mijn website"></label>
     <div class="actions"><button id="saveSettings" class="primary">Opslaan</button></div>
