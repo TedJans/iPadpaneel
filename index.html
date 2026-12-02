@@ -18,14 +18,30 @@
   <div class="clock"><div id="clock">--:--</div><div id="date"></div></div>
   <button class="menu" id="settingsOpen" aria-label="Instellingen">☰</button>
 </header>
+<section class="settings-inline hidden" id="settings">
+  <div class="dialog-head"><h2>Instellingen</h2><div class="settings-head-actions"><button class="primary" id="saveSettingsTop">Opslaan</button><button class="close" id="settingsClose" aria-label="Instellingen sluiten">×</button></div></div>
+  <label>Weerlocatie (plaatsnaam)<input id="city" placeholder="Bijv. Sneek"></label>
+  <p class="hint">Leeg laten: ThuisPaneel vraagt toestemming voor je locatie als je browser dat ondersteunt.</p>
+  <label>Nieuwswebsite<input id="newsUrl" placeholder="https://nos.nl/"></label>
+  <label>Nieuwsfeed (RSS)<input id="newsFeedUrl" placeholder="https://feeds.nos.nl/nosnieuwsalgemeen"></label>
+  <label>Eigen snelkoppeling<input id="shortcutUrl" placeholder="https://voorbeeld.nl"></label>
+  <label>Naam snelkoppeling<input id="shortcutName" placeholder="Bijv. Mijn website"></label>
+  <div class="actions"><button id="saveSettings" class="primary">Opslaan</button></div>
+  <hr>
+  <h3>Back-up</h3>
+  <p class="hint">Bewaar notities, herinneringen en instellingen als bestand. Op een ander apparaat kun je dit bestand terugzetten.</p>
+  <div class="actions"><button id="exportData">Back-up maken</button><button id="importButton">Back-up terugzetten</button><input id="importFile" type="file" accept="application/json" hidden></div>
+  <p class="hint">Systeeminformatie en app-versie staan hier. ThuisPaneel v1.0 · werkt zonder account.</p>
+  <p class="save-status" id="settingsStatus" aria-live="polite"></p>
+</section>
 <main>
   <section class="tiles">
-    <button class="tile blue" data-panel="agenda"><span class="symbol">▦</span><b>AGENDA</b><small id="agendaSummary">Bekijk of voeg afspraken toe</small></button>
-    <button class="tile orange" data-panel="mail"><span class="symbol">✉</span><b>GMAIL</b><small>Open je inbox</small></button>
-    <button class="tile green" data-panel="weather"><span class="symbol" id="weatherIcon">☀</span><b>WEER</b><small id="weatherSummary">Weer ophalen…</small></button>
-    <button class="tile purple" data-panel="news"><span class="symbol">▤</span><b>NIEUWS</b><small>Laatste headlines</small></button>
-    <button class="tile pink" data-panel="notes"><span class="symbol">✎</span><b>NOTITIES</b><small id="notesSummary">Eigen notities</small></button>
-    <button class="tile teal" data-panel="shortcuts"><span class="symbol">⌂</span><b>SNELKOPPELINGEN</b><small>Handige websites</small></button>
+    <article class="tile blue" data-panel="agenda"><button class="tile-head" aria-expanded="false"><span class="symbol">▦</span><b>AGENDA</b></button><small id="agendaSummary">Bekijk of voeg afspraken toe</small><div class="tile-details hidden" id="panel-agenda"></div></article>
+    <article class="tile orange" data-panel="mail"><button class="tile-head" aria-expanded="false"><span class="symbol">✉</span><b>GMAIL</b></button><small>Open je inbox</small><div class="tile-details hidden" id="panel-mail"></div></article>
+    <article class="tile green" data-panel="weather"><button class="tile-head" aria-expanded="false"><span class="symbol" id="weatherIcon">☀</span><b>WEER</b></button><small id="weatherSummary">Weer ophalen…</small><div class="tile-details hidden" id="panel-weather"></div></article>
+    <article class="tile purple" data-panel="news"><button class="tile-head" aria-expanded="false"><span class="symbol">▤</span><b>NIEUWS</b></button><small id="newsSummary">Laatste headlines ophalen…</small><div class="tile-details hidden" id="panel-news"></div></article>
+    <article class="tile pink" data-panel="notes"><button class="tile-head" aria-expanded="false"><span class="symbol">✎</span><b>NOTITIES</b></button><small id="notesSummary">Eigen notities</small><div class="tile-details hidden" id="panel-notes"></div></article>
+    <article class="tile teal" data-panel="shortcuts"><button class="tile-head" aria-expanded="false"><span class="symbol">⌂</span><b>SNELKOPPELINGEN</b></button><small>Handige websites</small><div class="tile-details hidden" id="panel-shortcuts"></div></article>
   </section>
   <section class="lower">
     <div class="panel reminder">
@@ -48,23 +64,6 @@
   <section class="dialog">
     <div class="dialog-head"><h2 id="dialogTitle">Onderdeel</h2><button class="close" id="closeDialog">×</button></div>
     <div id="dialogBody"></div>
-  </section>
-</div>
-<div class="overlay hidden" id="settings">
-  <section class="dialog">
-    <div class="dialog-head"><h2>Instellingen</h2><button class="close" id="settingsClose">×</button></div>
-    <label>Weerlocatie (plaatsnaam)<input id="city" placeholder="Bijv. Sneek"></label>
-    <p class="hint">Leeg laten: ThuisPaneel vraagt toestemming voor je locatie als je browser dat ondersteunt.</p>
-    <label>Nieuwswebsite<input id="newsUrl" placeholder="https://nos.nl/"></label>
-    <label>Nieuwsfeed (RSS)<input id="newsFeedUrl" placeholder="https://feeds.nos.nl/nosnieuwsalgemeen"></label>
-    <label>Eigen snelkoppeling<input id="shortcutUrl" placeholder="https://voorbeeld.nl"></label>
-    <label>Naam snelkoppeling<input id="shortcutName" placeholder="Bijv. Mijn website"></label>
-    <div class="actions"><button id="saveSettings" class="primary">Opslaan</button></div>
-    <hr>
-    <h3>Back-up</h3>
-    <p class="hint">Bewaar notities, herinneringen en instellingen als bestand. Op een ander apparaat kun je dit bestand terugzetten.</p>
-    <div class="actions"><button id="exportData">Back-up maken</button><button id="importButton">Back-up terugzetten</button><input id="importFile" type="file" accept="application/json" hidden></div>
-    <p class="hint">Systeeminformatie en app-versie staan hier. ThuisPaneel v1.0 · werkt zonder account.</p>
   </section>
 </div>
 <script src="app.js"></script>

@@ -5,6 +5,8 @@ Lichtgewicht Nederlandstalig dashboard voor een oudere iPad (Safari/iOS 12).
 ## Inhoud
 - Klok en datum
 - Tegels voor agenda, Gmail, weer, nieuws, notities en snelkoppelingen
+- Kaarten tonen hun eerste inhoudsregel en vergroten inline uit op dezelfde achtergrondkleur
+- Instellingen blijven zichtbaar tot je ze zelf sluit; opslaan staat boven en onderaan
 - Lokale agenda met afspraken toevoegen en verwijderen
 - Nieuwsheadlines uit een instelbare RSS-feed (standaard NOS)
 - Lokale herinneringen en notities
