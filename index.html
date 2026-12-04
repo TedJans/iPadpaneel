@@ -25,7 +25,14 @@
   <label>Nieuwswebsite<input id="newsUrl" placeholder="https://nos.nl/"></label>
   <label>Nieuwsfeed (RSS)<input id="newsFeedUrl" placeholder="https://feeds.nos.nl/nosnieuwsalgemeen"></label>
   <label>Google OAuth Client ID<input id="googleClientId" placeholder="1234567890-abc.apps.googleusercontent.com" autocomplete="off"></label>
-  <p class="hint">Gebruik een webapp OAuth-client-ID. Schakel in hetzelfde Cloud-project Calendar API en Gmail API in en voeg de website-origin toe als geautoriseerde JavaScript-origin. Vul hier geen client secret in.</p>
+  <p class="hint">Gebruik een webapp OAuth-client-ID. Schakel in hetzelfde Cloud-project Calendar API en Gmail API in en voeg de website-origin toe als geautoriseerde JavaScript-origin. ThuisPaneel vraagt alleen leestoegang en toont alleen de aangevinkte agenda’s. Vul hier geen client secret in.</p>
+  <div class="calendar-settings">
+    <div class="calendar-settings-head"><b>Google-agenda’s tonen</b><button type="button" id="loadCalendars">Agenda’s ophalen</button></div>
+    <p class="hint">Vink aan welke agenda’s in Agenda moeten verschijnen. Sla je keuze onderaan of bovenin op.</p>
+    <div id="calendarSettingsList"><p class="hint">Haal eerst je agenda’s op.</p></div>
+    <div class="calendar-settings-actions"><button type="button" id="selectAllCalendars">Alles</button><button type="button" id="selectNoCalendars">Geen</button></div>
+    <p class="save-status" id="calendarSettingsStatus" aria-live="polite"></p>
+  </div>
   <label>Eigen snelkoppeling<input id="shortcutUrl" placeholder="https://voorbeeld.nl"></label>
   <label>Naam snelkoppeling<input id="shortcutName" placeholder="Bijv. Mijn website"></label>
   <div class="actions"><button id="saveSettings" class="primary">Opslaan</button></div>
